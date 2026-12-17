@@ -33,7 +33,7 @@ jobs:
       - name: Generate static site
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-          BASE_URL: "https://rakun-official.com"
+          BASE_URL: "/Racun-Shop"
         run: python generate_site.py
 
       - name: Setup public dir
